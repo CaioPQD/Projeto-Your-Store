@@ -1,0 +1,280 @@
+/* Configurações globais */
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Onest:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --coverBtn: #3E50E5;
+  --newIcon: #EC1C1C;
+  --footerBackgroud: #3E3E3E;
+  --footerBackgroud2: #2B2B2B;
+}
+
+*{
+    font-family: "Heebo", 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configurações do header */
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 1rem 2rem;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 16px rgba(36, 36, 36, 0.25);
+    background: white;
+    z-index: 1000;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding-right: 100px;
+}
+
+nav a{
+    font-size: 17px;
+    text-decoration: none;
+    color: black;
+    padding: 5px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: white;
+    background: var(--coverBtn);
+    border-radius: 999px;
+}
+
+.logo{
+    padding-left: 100px;
+    margin-top: -40px;
+    font-size: 30px;
+    padding-top: -10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo:hover{
+    font-size: 32px;
+}
+
+span{
+    border-radius: 50%;
+}
+ /* ------------------------------ // ---------------------------------- */
+/* Configurção da página principal */
+/* Primeira sessão */
+/* Configurações dos elementos da sessão */
+section.mainCover{
+    background-image: url("./assets/cover.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 100px;
+    height: 690px;
+    width: 1920px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 0 10%;
+    color: white;
+    transition: transform 0.2s ease;
+}
+
+/* Configuração da div, textos e botão da sessão */
+div.mainCoverContent{
+    width: 510px;
+    height: 300px;
+}
+
+
+div.mainCoverContent h1{
+    font-size: 50px;
+    font-weight: 400px;
+    line-height: 1.25;
+}
+
+div.mainCoverContent p{
+    font-size: 20px;
+    font-weight: 100;
+}
+
+button.mainCoverBtn{
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 15px;
+    color: white;
+    background: var(--coverBtn);
+    border-radius: 999px;
+    border: none;
+    appearance: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.mainCoverBtn:hover{
+    padding: 12px 30px;
+    background-color: aliceblue;
+    color: var(--coverBtn);
+}
+
+
+/* Consfiguração da sessão best sellers */
+section.spacinSection {
+z-index: 999;
+}
+
+section.bestSellers h1{
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+div.hrBestSellers{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+div.hrBestSellers hr{
+    background-color: greenyellow;
+    border: 1px solid greenyellow;
+    width: 60px;
+    height: 5px;
+}
+
+div.profucts{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    gap: 100px;
+}
+
+
+/* Cards de produtos */
+div.productOne,
+div.productTwo,
+div.productThree {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid lightgray;
+    width: 400px;
+    height: 500px;
+    padding: 35px;
+    border-radius: 20px;
+    transition: transform 0.2s ease;
+}
+
+
+
+div.productOne img,
+div.productTwo img,
+div.productThree img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 55px;
+}
+
+div.productThree img {
+    margin-top: 55px;
+}
+
+div.infoProductOne,
+div.infoProductTwo,
+div.infoProductThree {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+
+div.infoProductOne h1,
+div.infoProductTwo h1,
+div.infoProductThree h1 {
+    margin-top: -25px;
+}
+
+div.productOne a,
+div.productTwo a,
+div.productThree a {
+    text-decoration: none;
+}
+
+div.productThree a {
+    margin-bottom: -25px;
+}
+
+div.productOne p,
+div.productTwo p,
+div.productThree p {
+    font-size: 20px;
+}
+
+p.oldPrice {
+    color: lightslategray;
+    position: relative;
+    left: 140px;
+    bottom: 63px;
+}
+
+button#productOneBtn,
+button#productTwoBtn,
+button#productThreeBtn {
+    background-color: white;
+    font-size: 20px;
+    border: 1px solid lightgrey;
+    margin: 5px;
+    padding: 6px 45px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+button#productThreeBtn {
+  margin-top: -30px;
+}
+
+button#productOneBtn:hover,
+button#productTwoBtn:hover,
+button#productThreeBtn:hover {
+    background-color: aliceblue;
+    color: var(--coverBtn);
+}
+
+span#New-one,
+span#New-two,
+span#New-three {
+    background-color: var(--newIcon);
+    color: white;
+    font-size: 14px;
+    padding: 3px 20px;
+    border-radius: 20px;
+    position: relative;
+    left: 150px;
+    bottom: 15px;
+}
+
+/* Aumenta o tamanho das divs quando passa o mouse em cima */
+div.productOne:hover,
+div.productTwo:hover,
+div.productThree:hover,
+section.mainCover:hover {
+    transform: scale(1.03);
+}
+
+
+
